@@ -8,6 +8,8 @@ const TONES = {
   peach: ['#e6a07c', '#fde2cf'],
   mauve: ['#9a5768', '#dc9fab'],
   white: ['#e9e2d6', '#ffffff'],
+  wine: ['#4f0a17', '#a3233a'],
+  ivory: ['#e6d6bd', '#fffdf7'],
 }
 
 export function FloraDefs() {
@@ -37,6 +39,29 @@ export function FloraDefs() {
           <stop offset="0.45" stopColor="#ffe6a3" />
           <stop offset="1" stopColor="#ffd27a" stopOpacity="0" />
         </radialGradient>
+        <linearGradient id="lanternGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#a87b2f" />
+          <stop offset="0.45" stopColor="#f3dc9f" />
+          <stop offset="1" stopColor="#9a6e28" />
+        </linearGradient>
+        <radialGradient id="lanternGlow" cx="0.5" cy="0.7" r="0.7">
+          <stop offset="0" stopColor="#fff6d6" />
+          <stop offset="0.5" stopColor="#ffd77e" />
+          <stop offset="1" stopColor="#d48d2e" />
+        </radialGradient>
+        <linearGradient id="archIvory" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#fffcf5" />
+          <stop offset="0.6" stopColor="#f8efdf" />
+          <stop offset="1" stopColor="#ecdcbf" />
+        </linearGradient>
+        <linearGradient id="archMist" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#f3e3c2" stopOpacity="0" />
+          <stop offset="1" stopColor="#e2c48d" stopOpacity="0.55" />
+        </linearGradient>
+        <linearGradient id="mosqueFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#efe0c0" stopOpacity="0.55" />
+          <stop offset="1" stopColor="#dcc394" stopOpacity="0.9" />
+        </linearGradient>
         <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#b8904f" />
           <stop offset="0.5" stopColor="#f0d9a4" />
@@ -163,6 +188,7 @@ const PALETTES = {
   peach: ['peach', 'blush', 'cream', 'white'],
   mauve: ['rose', 'mauve', 'blush', 'white'],
   cream: ['cream', 'blush', 'white', 'peach'],
+  wine: ['wine', 'wine', 'ivory', 'white'],
 }
 
 // Radial bouquet — centred in a 400×400 box so it works as a corner piece or a centrepiece.

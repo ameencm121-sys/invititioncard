@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { wedding } from '../data'
-import { Bouquet, Butterfly } from './Flora'
+import { Bouquet } from './Flora'
+import { GoldSprig, WaxSeal } from './Ornaments'
 
-// Opening screen: a floral-sealed envelope that opens on tap.
+// Opening screen: a burgundy, gold-foiled envelope with a gold wax seal.
 export default function Envelope({ onOpen }) {
   const [opening, setOpening] = useState(false)
 
@@ -13,29 +14,28 @@ export default function Envelope({ onOpen }) {
     setTimeout(onOpen, 1900)
   }
 
-  const corner = (cls, palette, delay) => (
-    <motion.div
-      className={`env-corner ${cls}`}
-      initial={{ opacity: 0, scale: 0.6 }}
-      animate={{ opacity: 1, scale: 1 }}
-      transition={{ delay, duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
-    >
-      <Bouquet className="sway" palette={palette} />
-    </motion.div>
-  )
-
   return (
     <motion.div
       className="envelope-screen"
-      exit={{ opacity: 0, scale: 1.1, filter: 'blur(6px)' }}
+      exit={{ opacity: 0, scale: 1.08, filter: 'blur(6px)' }}
       transition={{ duration: 1, ease: 'easeInOut' }}
     >
-      {corner('tl', 'blush', 0.1)}
-      {corner('tr', 'peach', 0.25)}
-      {corner('bl', 'mauve', 0.4)}
-      {corner('br', 'blush', 0.55)}
-      <Butterfly className="fly fly-1" color="#e9b1ad" />
-      <Butterfly className="fly fly-2" color="#c9a467" />
+      <motion.div
+        className="env-roses tr"
+        initial={{ opacity: 0, scale: 0.7 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ delay: 0.15, duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <Bouquet className="sway" palette="wine" />
+      </motion.div>
+      <motion.div
+        className="env-roses bl"
+        initial={{ opacity: 0, scale: 0.7 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ delay: 0.35, duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <Bouquet className="sway delay" palette="wine" />
+      </motion.div>
 
       <motion.p
         className="envelope-kicker"
@@ -64,16 +64,14 @@ export default function Envelope({ onOpen }) {
           </span>
           <span className="env-letter-date">17 · 01 · 2027</span>
         </span>
-        <span className="env-front" />
+        <span className="env-front">
+          <span className="env-caption">Our Wedding</span>
+        </span>
         <span className="env-flap" />
-        <span className="env-seal">
-          <span className="seal-text">
-            A<i>&amp;</i>Z
-          </span>
-        </span>
         <span className="env-sprig">
-          <Bouquet palette="blush" />
+          <GoldSprig />
         </span>
+        <WaxSeal a="A" b="Z" className="env-seal" />
       </motion.button>
 
       <motion.p

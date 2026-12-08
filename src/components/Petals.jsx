@@ -11,7 +11,7 @@ export default function Petals({ count = 18, fixed = true }) {
         duration: 11 + Math.random() * 12,
         delay: -Math.random() * 22,
         drift: (Math.random() - 0.5) * 220,
-        kind: ['blush', 'rose', 'cream', 'blush', 'leaf'][i % 5],
+        kind: ['wine', 'ivory', 'wine', 'gold', 'ivory'][i % 5],
       })),
     [count]
   )

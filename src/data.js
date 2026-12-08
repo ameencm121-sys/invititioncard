@@ -4,10 +4,13 @@ export const wedding = {
   bride: 'Zulfa Janees',
   groomShort: 'Ameen',
   brideShort: 'Zulfa',
-  // 17 January 2027, 11:00 AM India Standard Time
-  date: new Date('2027-01-17T11:00:00+05:30'),
+  // Optional: shown as "S/O ..." and "D/O ..." on the Nikah card. Leave empty to hide.
+  groomParents: '',
+  brideParents: '',
+  // 17 January 2027, Noon India Standard Time
+  date: new Date('2027-01-17T12:00:00+05:30'),
   dateLabel: 'Sunday, 17 January 2027',
-  timeLabel: '11:00 AM',
+  timeLabel: 'Noon',
   venue: 'Hilton Auditorium',
   city: 'Manjeri, Malappuram, Kerala',
   mapQuery: 'Hilton Auditorium Manjeri',
@@ -53,7 +56,3 @@ export function downloadICS() {
   a.click()
   URL.revokeObjectURL(url)
 }
-
-// WhatsApp number (country code + number, digits only, e.g. '919876543210') that RSVPs are sent to.
-// Leave empty to let the guest pick a contact in WhatsApp.
-export const rsvpPhone = ''

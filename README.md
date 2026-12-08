@@ -1,6 +1,6 @@
 # invititioncard
 
-Wedding invitation website for **Ameen Yasir & Zulfa Janees** — 17 January 2027, 11:00 AM, Hilton Auditorium, Manjeri.
+Wedding invitation website for **Ameen Yasir & Zulfa Janees** — 17 January 2027, Noon, Hilton Auditorium, Manjeri.
 
 Live: https://ameen-zulfa-wedding-invitation.web.app
 
@@ -20,4 +20,4 @@ npm run build
 firebase deploy --only hosting
 ```
 
-Event details (names, date, venue, RSVP WhatsApp number) live in `src/data.js`.
+Event details (names, date, venue) live in `src/data.js`.
